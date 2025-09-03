@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Informasi Desa Kayuambon</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- AOS Animate On Scroll -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    :root {
+      --coklat: #6f4e37;
+      --coklat-muda: #a07855;
+      --cream: #f5f0e6;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--cream);
+      padding-top: 70px;
+    }
+    .navbar {
+      background: linear-gradient(45deg, var(--coklat), var(--coklat-muda));
+    }
+    .navbar .nav-link.active {
+      color: #ffd700 !important;
+      font-weight: bold;
+    }
+    .hero {
+      background: linear-gradient(120deg, var(--coklat), var(--coklat-muda));
+      color: white;
+      text-align: center;
+      padding: 120px 0;
+    }
+    .section-title {
+      color: var(--coklat);
+      font-weight: bold;
+    }
+    .card {
+      border: none;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .counter {
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--coklat);
+    }
+    .footer {
+      background: var(--coklat);
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="80" tabindex="0">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#"><i class="fas fa-tree"></i> Desa Kayuambon</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#profil">Profil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#geografis">Geografis</a></li>
+        <li class="nav-item"><a class="nav-link" href="#demografi">Demografi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#potensi">Potensi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#organisasi">Organisasi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero d-flex align-items-center">
+  <div class="container" data-aos="zoom-in">
+    <h1 class="fw-bold">Selamat Datang di Desa Kayuambon</h1>
+    <p class="lead">Kayuambon CANTIK (Cerdas, Amanah, Netralitas, Tekun, Iman, Keberhasilan)</p>
+  </div>
+</section>
+
+<!-- Profil -->
+<section id="profil" class="py-5">
+  <div class="container" data-aos="fade-up">
+    <h2 class="text-center section-title mb-4">Profil Desa</h2>
+    <p class="text-center">Desa Kayuambon terbentuk pada 23 Agustus 1983 melalui pemekaran dari Desa Cibogo (SK Gubernur Jabar No. 461/SK-178/PEMDES/1983). Nama Kayuambon diambil dari sebuh pohon yang berasal dari daerah Ambon yang ditanam oleh orang Belanda sekitar tahun 1945, pohon itu dikenal dengan nama kayu Jati Ambon yang menurut tcerita tokoh masyarakat tumbuh besar di Desa Cibogo saat itu, maka untuk mengenang pohon tersebut dijadikanlah nama Desa yaitu "Desa Kayuambon".</p>
+  </div>
+</section>
+
+<!-- Geografis -->
+<section id="geografis" class="py-5 bg-white">
+  <div class="container" data-aos="fade-right">
+    <h2 class="text-center section-title mb-4">Letak Geografis</h2>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item">Ketinggian: 1250 m dpl</li>
+      <li class="list-group-item">Suhu Udara: 18 - 22 °C</li>
+      <li class="list-group-item">Luas Wilayah: 180,21 Ha</li>
+      <li class="list-group-item">Pembagian Wilayah: 4 Dusun, 13 RW, 37 RT</li>
+      <li class="list-group-item">Jarak ke Kabupaten: 23 KM, Kecamatan: 2 KM, Provinsi: 22 KM</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Demografi -->
+<section id="demografi" class="py-5">
+  <div class="container" data-aos="fade-left">
+    <h2 class="text-center section-title mb-4">Kondisi Demografi</h2>
+    <div class="row text-center">
+      <div class="col-md-4">
+        <p class="counter" data-target="2874">0</p>
+        <p>Jumlah KK</p>
+      </div>
+      <div class="col-md-4">
+        <p class="counter" data-target="9102">0</p>
+        <p>Jumlah Penduduk</p>
+      </div>
+      <div class="col-md-4">
+        <p class="counter" data-target="505">0</p>
+        <p>Kepadatan (jiwa/km²)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Potensi -->
+<section id="potensi" class="py-5 bg-white">
+  <div class="container" data-aos="zoom-in">
+    <h2 class="text-center section-title mb-4">Potensi Desa</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <i class="fas fa-tractor fa-3x text-success mb-3"></i>
+          <h5>Mata Pencaharian</h5>
+          <p>Mayoritas warga bekerja sebagai wiraswasta (37,4%) dan karyawan (21%).</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <i class="fas fa-school fa-3x text-primary mb-3"></i>
+          <h5>Lembaga Pendidikan</h5>
+          <p>1 SMA Negeri, 1 SMA Swasta, 1 SMP, 2 SD, 5 PAUD, 3 TK tersedia di desa.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <i class="fas fa-handshake fa-3x text-warning mb-3"></i>
+          <h5>Organisasi Ekonomi</h5>
+          <p>Koperasi, BUMDes, UP2K-PKK, PEKKA, dan program KOTAKU mendukung perekonomian warga.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Organisasi -->
+<section id="organisasi" class="py-5">
+  <div class="container" data-aos="fade-up">
+    <h2 class="text-center section-title mb-4">Struktur Organisasi Pemerintah Desa</h2>
+    <p class="text-center">Kepala Desa: <strong>Hari Irawan</strong> | Sekretaris: <strong>M. Chandra G</strong></p>
+    <p class="text-center">Kasi Perencanaan: Nuryanti P.D | Kasi Keuangan: Rohendi S.Pd.I | Kaur Umum & TU: Komalasari</p>
+    <p class="text-center">Kasi Pelayanan: Maman Bindriyatno S.Pd | Kasi Kesejahteraan: Triyono Saepudin | Kasi Pemerintahan: Dedi Ateng Pramudya P.A</p>
+    <p class="text-center">Kepala Dusun: Solihin, Hikmah W.A, dan lainnya</p>
+  </div>
+</section>
+
+<!-- Galeri -->
+<section id="galeri" class="py-5 bg-white">
+  <div class="container" data-aos="fade-up">
+    <h2 class="text-center section-title mb-4">Galeri Kegiatan Desa</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <i class="fas fa-broom fa-3x text-success mb-3"></i>
+          <h5>Gotong Royong</h5>
+          <p>Kegiatan rutin warga membersihkan lingkungan desa.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <i class="fas fa-drum fa-3x text-danger mb-3"></i>
+          <h5>Festival Budaya</h5>
+          <p>Perayaan tahunan menampilkan seni, musik, dan kuliner tradisional.</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card p-4">
+          <i class="fas fa-store fa-3x text-warning mb-3"></i>
+          <h5>Pelatihan UMKM</h5>
+          <p>Pengembangan usaha kecil masyarakat untuk meningkatkan ekonomi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kontak -->
+<section id="kontak" class="py-5">
+  <div class="container text-center" data-aos="zoom-in">
+    <h2 class="section-title mb-4">Kontak Desa</h2>
+    <p><i class="fas fa-map-marker-alt"></i> Jl. Maribaya No.94, Lembang 40391</p>
+    <p><i class="fas fa-phone"></i> (022) 2788905</p>
+    <p><i class="fas fa-envelope"></i> desa.kayuambon.2002@example.com</p>
+    <!-- Google Maps -->
+    <div class="ratio ratio-16x9 mt-3">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.739828185591!2d107.617123!3d-6.822978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e1dba73ed83b%3A0x2f12c36a9a1dfbc2!2sKayuambon%2C%20Lembang%2C%20Bandung%20Barat!5e0!3m2!1sid!2sid!4v1700000000000" 
+        style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2025 Desa Kayuambon. All Rights Reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  // Inisialisasi AOS
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+
+  // Counter animasi
+  const counters = document.querySelectorAll('.counter');
+  counters.forEach(counter => {
+    counter.innerText = '0';
+    const updateCounter = () => {
+      const target = +counter.getAttribute('data-target');
+      const c = +counter.innerText;
+      const increment = target / 200; // kecepatan
+      if (c < target) {
+        counter.innerText = Math.ceil(c + increment);
+        setTimeout(updateCounter, 15);
+      } else {
+        counter.innerText = target;
+      }
+    };
+    updateCounter();
+  });
+</script>
+</body>
+</html>
